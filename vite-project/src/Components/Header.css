@@ -1,0 +1,139 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #212121;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  gap: 20px;
+}
+
+/* Left Section */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 150px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* YouTube Logo - Exact emoji size */
+.youtube-logo {
+  width: 80px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.youtube-logo:hover {
+  opacity: 0.9;
+}
+
+/* Center Section - Search */
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px 15px;
+  background-color: #121212;
+  border: 1px solid #303030;
+  border-radius: 20px;
+  color: white;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-input:focus {
+  border-color: #065fd4;
+}
+
+.search-input::placeholder {
+  color: #888;
+}
+
+/* Right Section */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 120px;
+  justify-content: flex-end;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    padding: 8px 12px;
+  }
+  
+  .header-left {
+    gap: 10px;
+    min-width: auto;
+  }
+  
+  .youtube-logo {
+    width: 65px;
+    height: 15px;
+  }
+  
+  .search-input {
+    max-width: 300px;
+    font-size: 14px;
+  }
+  
+  .icon-btn {
+    font-size: 18px;
+    width: 35px;
+    height: 35px;
+  }
+}

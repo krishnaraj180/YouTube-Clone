@@ -1,0 +1,25 @@
+.app{
+  min-height:100vh;
+  background-color: #0f0f0f;
+}
+
+.main-content{
+  padding: 30px;
+}
+
+.loading{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 24px;
+  color: white;
+  background-color: #0f0f0f;
+}
+
+.no-videos{
+  text-align: center;
+  color: #aaa;
+  font-size: 20px;
+  margin-top: 50px;
+}
